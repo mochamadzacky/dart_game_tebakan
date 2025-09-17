@@ -10,4 +10,9 @@ void main() {
   }
 
   print("Faktorial dari $n adalah $hasil");
+
+  if (n < 0) {
+  print("Angka tidak boleh negatif!");
+  return;
+}
 }
