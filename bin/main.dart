@@ -21,4 +21,6 @@ void main() {
       print("🎉 Selamat! Kamu berhasil menebak dalam $percobaan percobaan.");
     }
   }
+
+  print("Game selesai setelah $percobaan percobaan.");
 }
